@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Emrullah AKTÜRK</h1>
-<h3 align="center">Native Android Developer</h3>
+<h3 align="center">Web & Native Android Developer</h3>
 
 - 🔭 I’m currently working on **Native Android Development**
 
