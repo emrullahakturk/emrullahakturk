@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Emrullah AKTÜRK</h1>
 <h3 align="center">Web Developer</h3>
 
-- 🔭 I’m currently working on **Web Development**
+- 🔭 I’m currently working on **Development**
 
 - 📫 How to reach me **akturk.emrullah@hotmail.com**
 
